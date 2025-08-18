@@ -19,6 +19,7 @@
       referrerpolicy="no-referrer"
     />
     <link href="assets/png/icon-192x192.png" rel="icon" type="image/x-icon" />
+    <link rel="stylesheet" href="assets/themes.css" />
 
     <title>Lego Art Remix</title>
 
@@ -230,30 +231,46 @@
   </head>
 
   <body>
-    <div style="margin: 10px; padding-bottom: 30px; overflow: hidden; min-height: calc(100vh - 60px)">
-      <h1 style="margin-bottom: 0; margin-left: 4px">Lego Art Remix</h1>
-      <div style="margin-bottom: 10px; margin-left: 6px">
-        <small> The Intelligent, Easy to Use Lego Mosaic Maker </small>
-        <div style="margin-bottom: 5px">
-          <small>
-            <span>Made with ♥ by Deb</span> &bull;
-            <a href="https://github.com/debkbanerji/lego-art-remix" target="_blank">Source Code</a>
-          </small>
+    <!-- Header moderno com gradiente -->
+    <div class="gradient-header fade-in">
+      <div class="container-fluid">
+        <div class="row align-items-center">
+          <div class="col-md-8">
+            <h1 style="margin: 0; font-weight: 700; font-size: 2.5rem;">
+              🧱 Lego Art Remix
+            </h1>
+            <p style="margin: 5px 0 0 0; font-size: 1.1rem; opacity: 0.9;">
+              Criador Inteligente e Fácil de Mosaicos Lego
+            </p>
+          </div>
+          <div class="col-md-4 text-right">
+            <small style="opacity: 0.8;">
+              <span>Feito com ♥ por Deb</span> &bull;
+              <a href="https://github.com/debkbanerji/lego-art-remix" target="_blank" style="color: white;">
+                Código Fonte
+              </a>
+            </small>
+          </div>
         </div>
       </div>
-      <canvas id="background-image-cache-canvas" hidden></canvas>
-
-      <div>
-        <div class="progress" style="height: 8px; margin-bottom: 2px" id="universal-loading-progress">
-          <div class="progress-bar indeterminate style=" height:10px"">
-        </div>
-      </div>
-      <div style="height: 8px; margin-bottom: 2px" id="universal-loading-progress-complement" hidden></div>
     </div>
 
+    <div class="container-fluid" style="padding: 20px; min-height: calc(100vh - 120px)">
+      <canvas id="background-image-cache-canvas" hidden></canvas>
+
+      <!-- Barra de progresso moderna -->
+      <div class="modern-card" style="padding: 15px; margin-bottom: 20px; background: var(--card-bg);">
+        <div class="progress" style="height: 10px; margin-bottom: 5px; border-radius: 5px;" id="universal-loading-progress">
+          <div class="progress-bar indeterminate" style="height: 10px; border-radius: 5px;">
+          </div>
+        </div>
+        <div style="height: 10px; margin-bottom: 5px;" id="universal-loading-progress-complement" hidden></div>
+        <small class="text-muted" id="loading-status">Carregando aplicação...</small>
+      </div>
+
     <div class="row" id="steps-row" hidden>
-      <div id="step-1" class="col-6 col-md-3 hide-on-step-3-expansion">
-        <div class="card" style="padding: 10px; margin-bottom: 10px">
+      <div id="step-1" class="col-6 col-md-3 hide-on-step-3-expansion slide-in">
+        <div class="modern-card" style="padding: 15px; margin-bottom: 15px">
           <ul class="nav nav-tabs 3d-selector-tabs" role="tablist" hidden>
             <li class="nav-item">
               <a
@@ -590,8 +607,8 @@
         </div>
       </div>
 
-      <div id="step-2" class="col-6 col-md-3 hide-on-step-3-expansion">
-        <div class="card" style="padding: 10px; margin-bottom: 10px">
+      <div id="step-2" class="col-6 col-md-3 hide-on-step-3-expansion slide-in">
+        <div class="modern-card" style="padding: 15px; margin-bottom: 15px">
           <ul class="nav nav-tabs 3d-selector-tabs" role="tablist" hidden>
             <li class="nav-item">
               <a
@@ -977,8 +994,8 @@
         </div>
       </div>
 
-      <div id="step-3" class="col-6 col-md-3">
-        <div class="card" style="padding: 10px; margin-bottom: 10px">
+      <div id="step-3" class="col-6 col-md-3 slide-in">
+        <div class="modern-card" style="padding: 15px; margin-bottom: 15px">
           <ul class="nav nav-tabs 3d-selector-tabs" role="tablist" hidden>
             <li class="nav-item">
               <a
@@ -1512,8 +1529,8 @@
         </div>
       </div>
 
-      <div id="step-4" class="col-6 col-md-3 hide-on-step-3-expansion">
-        <div class="card" style="padding: 10px; margin-bottom: 10px">
+      <div id="step-4" class="col-6 col-md-3 hide-on-step-3-expansion slide-in">
+        <div class="modern-card" style="padding: 15px; margin-bottom: 15px">
           <ul class="nav nav-tabs 3d-selector-tabs" role="tablist" hidden>
             <li class="nav-item">
               <a
@@ -2012,9 +2029,10 @@
           <canvas id="input-depth-canvas" hidden></canvas>
           <span id="image-input">
             <input type="file" id="input-image-selector-hidden" name="input-image-selector-hidden" hidden />
-            <div style="margin-top: 12px">
-              <button class="btn btn-success" type="button" id="input-image-selector" disabled>
-                Select Input Image
+            <div style="margin-top: 15px;">
+              <button class="modern-button primary" type="button" id="input-image-selector" disabled 
+                      style="width: 100%; padding: 12px 20px; font-size: 16px; font-weight: 600;">
+                📁 Selecionar Imagem
               </button>
             </div>
           </span>
@@ -2035,25 +2053,31 @@
             ></small
           >
           <span id="run-example-input-container" hidden>
-            <span style="margin-left: 8px; margin-right: 8px; font-weight: 600">Or</span>
-            <button class="btn btn-success" type="button" id="run-example-input" disabled>See an Example</button>
+            <div style="text-align: center; margin: 15px 0;">
+              <span style="color: var(--text-muted); font-weight: 500;">ou</span>
+            </div>
+            <button class="modern-button" type="button" id="run-example-input" disabled
+                    style="width: 100%; padding: 10px 20px; font-weight: 500;">
+              ✨ Ver Exemplo
+            </button>
           </span>
         </div>
       </div>
     </div>
 
-    <div class="card card-body" style="padding-bottom: 10px; margin-top: 10px">
+    <div class="modern-card fade-in" style="padding: 20px; margin-top: 20px;">
       <div class="row">
         <div class="col-sm">
-          <h5>
+          <h5 style="color: var(--accent-primary); font-weight: 600; margin-bottom: 15px;">
             <a
               data-toggle="collapse"
               href="#articles"
               aria-expanded="false"
               aria-controls="articles"
               id="toggle-tech-talk-button"
+              style="color: var(--accent-primary); text-decoration: none;"
             >
-              Tech Talk + Other Media
+              🎥 Tech Talk + Outras Mídias
             </a>
           </h5>
           <div class="collapse" id="articles">
@@ -2132,11 +2156,14 @@
         </div>
       </div>
     </div>
-    <div class="card card-body" style="padding-bottom: 10px; margin-top: 10px">
+    <div class="modern-card fade-in" style="padding: 20px; margin-top: 20px;">
       <div class="row">
         <div class="col-sm">
-          <h5>
-            <a data-toggle="collapse" href="#about" aria-expanded="false" aria-controls="about"> About </a>
+          <h5 style="color: var(--accent-primary); font-weight: 600; margin-bottom: 15px;">
+            <a data-toggle="collapse" href="#about" aria-expanded="false" aria-controls="about" 
+               style="color: var(--accent-primary); text-decoration: none;"> 
+               ℹ️ Sobre o Projeto
+            </a>
           </h5>
           <div class="collapse" id="about">
             <div style="margin-bottom: 15px">
@@ -2210,11 +2237,14 @@
         </div>
       </div>
     </div>
-    <div class="card card-body" style="padding-bottom: 10px; margin-top: 10px" id="metrics-card" hidden>
+    <div class="modern-card fade-in" style="padding: 20px; margin-top: 20px;" id="metrics-card" hidden>
       <div class="row">
         <div class="col-sm">
-          <h5>
-            <a data-toggle="collapse" href="#metrics" aria-expanded="false" aria-controls="metrics"> Usage Metrics </a>
+          <h5 style="color: var(--accent-primary); font-weight: 600; margin-bottom: 15px;">
+            <a data-toggle="collapse" href="#metrics" aria-expanded="false" aria-controls="metrics"
+               style="color: var(--accent-primary); text-decoration: none;"> 
+               📊 Métricas de Uso
+            </a>
           </h5>
           <div class="collapse" id="metrics">
             <small>
@@ -2242,22 +2272,21 @@
         return "#" + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1);
       }
 
-      function handleDarkModeChange() {
-        const isDarkModeEnabled = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-        Array.from(document.getElementsByClassName("dark-mode-stylesheet")).forEach((stylesheet) => {
-          stylesheet.disabled = !isDarkModeEnabled;
-        });
-
+      function createModernBackground() {
         const canvas = document.getElementById("background-image-cache-canvas");
         const ctx = canvas.getContext("2d");
 
-        const CIRCLE_RADIUS = 10;
-        const WIDTH_COUNT = 40;
-        const HEIGHT_COUNT = 20;
-        const MIN_CIRCLE_BRIGHTNESS = 245;
+        const CIRCLE_RADIUS = 12;
+        const WIDTH_COUNT = 35;
+        const HEIGHT_COUNT = 18;
+        const MIN_CIRCLE_BRIGHTNESS = 240;
 
         canvas.width = CIRCLE_RADIUS * WIDTH_COUNT;
         canvas.height = CIRCLE_RADIUS * HEIGHT_COUNT;
+
+        // Detectar tema atual
+        const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
+        const isDark = currentTheme === 'dark';
 
         for (let i = 0; i < HEIGHT_COUNT; i++) {
           for (let j = 0; j < WIDTH_COUNT; j++) {
@@ -2265,26 +2294,53 @@
             ctx.arc(
               CIRCLE_RADIUS + 2 * i * CIRCLE_RADIUS,
               CIRCLE_RADIUS + 2 * j * CIRCLE_RADIUS,
-              CIRCLE_RADIUS,
+              CIRCLE_RADIUS * 0.8,
               0,
               2 * Math.PI
             );
+            
             let brightness = MIN_CIRCLE_BRIGHTNESS + Math.floor(Math.random() * (255 - MIN_CIRCLE_BRIGHTNESS));
-            if (isDarkModeEnabled) {
+            if (isDark) {
               brightness = 255 - brightness;
+              brightness = Math.max(brightness, 20); // Garantir que não fique muito escuro
             }
-            ctx.fillStyle = rgbToHex(brightness, brightness, brightness);
+            
+            // Adicionar variação sutil baseada no tema
+            let color = `rgb(${brightness}, ${brightness}, ${brightness})`;
+            if (currentTheme === 'ocean') {
+              color = `rgba(33, 150, 243, ${0.1 + Math.random() * 0.1})`;
+            } else if (currentTheme === 'forest') {
+              color = `rgba(76, 175, 80, ${0.1 + Math.random() * 0.1})`;
+            } else if (currentTheme === 'sunset') {
+              color = `rgba(255, 87, 34, ${0.1 + Math.random() * 0.1})`;
+            } else if (currentTheme === 'purple') {
+              color = `rgba(156, 39, 176, ${0.1 + Math.random() * 0.1})`;
+            }
+            
+            ctx.fillStyle = color;
             ctx.fill();
           }
         }
 
         const dataURL = canvas.toDataURL("image/png", 1.0);
-
         document.body.style.backgroundImage = `url('${dataURL}')`;
       }
 
-      handleDarkModeChange();
-      window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", handleDarkModeChange);
+      // Criar background inicial
+      setTimeout(createModernBackground, 100);
+      
+      // Recriar background quando o tema mudar
+      document.addEventListener('themeChanged', createModernBackground);
+      
+      // Fallback para detecção de mudança de preferência do sistema
+      if (window.matchMedia) {
+        window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+          // Só aplicar se não houver tema personalizado salvo
+          if (!localStorage.getItem('selectedTheme')) {
+            setTimeout(createModernBackground, 100);
+          }
+        });
+      }
     </script>
 
     <!-- Add firebase to log performance -->
@@ -2339,6 +2395,7 @@
     <script src="js/algo.js"></script>
     <script src="js/index.js"></script>
     <script src="js/metrics.js"></script>
+    <script src="js/theme-manager.js"></script>
 
     <script>
       // note that the disableServiceWorker param only disables new service worker registration
@@ -2354,10 +2411,20 @@
       }
     </script>
 
-    <footer>
-      <small class="footer">
-        <p>This project is not affiliated with The Lego Group</p>
-      </small>
+    <footer class="modern-card fade-in" style="margin: 30px 20px 20px 20px; padding: 20px; text-align: center;">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <small style="color: var(--text-muted);">
+            Este projeto não é afiliado ao Grupo Lego
+          </small>
+        </div>
+        <div class="col-md-6 text-right">
+          <small style="color: var(--text-secondary);">
+            🎨 Interface modernizada | ⚡ Powered by Bootstrap & Custom Themes
+          </small>
+        </div>
+      </div>
     </footer>
+    </div> <!-- Fechar container-fluid -->
   </body>
 </html>
