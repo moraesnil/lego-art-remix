@@ -3017,3 +3017,10 @@ document.getElementById("toggle-tech-talk-button").addEventListener("click", () 
 });
 
 enableInteraction(); // enable interaction once everything has loaded in
+
+document.getElementById("color-palette-options").addEventListener("click", (e) => {
+    const palette = e.target.dataset.palette;
+    if (palette) {
+        document.getElementById("color-palette-stylesheet").href = `css/${palette}.css`;
+    }
+});
