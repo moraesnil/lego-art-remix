@@ -1,0 +1,46 @@
+html,
+body {
+  background-color: #f4e8d1;
+  color: #4a4137;
+}
+
+.card {
+  background-color: rgba(244, 232, 209, 0.6);
+  border-color: #d3c0a5;
+}
+
+.btn-outline-dark {
+    color: #4a4137;
+    border-color: #4a4137;
+}
+
+.btn {
+    color: #4a4137;
+}
+.btn-info {
+    color: #fff;
+    background-color: #795548;
+    border-color: #795548;
+}
+
+.btn-success {
+    color: #fff;
+    background-color: #8c7b75;
+    border-color: #8c7b75;
+}
+
+.btn-warning {
+    color: #fff;
+    background-color: #a1887f;
+    border-color: #a1887f;
+}
+
+.table {
+    color: #4a4137;
+    border-color: #d3c0a5;
+}
+
+td,
+th {
+    border-color: #d3c0a5;
+}
